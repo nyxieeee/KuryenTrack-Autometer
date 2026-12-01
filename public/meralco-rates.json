@@ -1,0 +1,14 @@
+{
+  "latest": "2026-11",
+  "checkedAt": "2026-12-01T16:49:49.482Z",
+  "rates": {
+    "2026-11": {
+      "phpPerKwh": 15.551,
+      "source": "https://www.meralco.com.ph/media/advisories/higher-residential-rates-this-november-2026"
+    },
+    "2026-10": {
+      "phpPerKwh": 15.0615,
+      "source": "https://www.meralco.com.ph/media/articles/higher-residential-rates-october-2026"
+    }
+  }
+}
